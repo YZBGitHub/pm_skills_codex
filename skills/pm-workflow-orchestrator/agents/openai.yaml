@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Workflow Orchestrator"
+  short_description: "Route work across PM specialist skills"
+  default_prompt: "Use $pm-workflow-orchestrator to run the full PM workflow from requirement discovery through PRD, review, prototype, and delivery planning."

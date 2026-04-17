@@ -1,0 +1,4 @@
+interface:
+  display_name: "UIUX Prototype Designer"
+  short_description: "Turn requirements into flows and wireframes"
+  default_prompt: "Use $uiux-prototype-designer to convert a requirement into user flow, page structure, and low-fidelity prototype output."

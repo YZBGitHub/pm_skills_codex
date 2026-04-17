@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploy Operator"
+  short_description: "Handle release execution and launch checks"
+  default_prompt: "Use $deploy-operator to prepare a lightweight deployment and rollout checklist for this release."

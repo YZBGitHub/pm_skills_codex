@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Reviewer"
+  short_description: "Review implementation risk and regressions"
+  default_prompt: "Use $code-reviewer to review this implementation for regressions, requirement mismatch, and missing tests."

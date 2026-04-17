@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Writer"
+  short_description: "Draft structured PRDs with stories and criteria"
+  default_prompt: "Use $prd-writer to turn a requirement brief into a review-ready PRD.md with user stories and acceptance criteria."

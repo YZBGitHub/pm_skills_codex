@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Analyst"
+  short_description: "Clarify goals, scope, and requirement signals"
+  default_prompt: "Use $requirements-analyst to turn a rough business ask into a structured requirement brief with scope, risks, and open questions."

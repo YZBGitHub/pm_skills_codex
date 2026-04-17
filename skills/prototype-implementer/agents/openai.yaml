@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prototype Implementer"
+  short_description: "Turn prototype specs into HTML or React"
+  default_prompt: "Use $prototype-implementer to convert this PRD or prototype note into an implementation-ready HTML or React prototype."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Reviewer"
+  short_description: "Find gaps, ambiguity, and release risk"
+  default_prompt: "Use $requirements-reviewer to review this PRD and surface blocking gaps, hidden assumptions, and readiness risks."

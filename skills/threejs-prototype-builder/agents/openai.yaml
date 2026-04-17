@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js Prototype Builder"
+  short_description: "Build 3D prototype scenes with three.js"
+  default_prompt: "Use $threejs-prototype-builder to turn this prototype idea into a three.js based 3D demo or interactive product scene."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow Optimizer"
+  short_description: "Improve prompts, templates, and role fit"
+  default_prompt: "Use $workflow-optimizer to review this PM skill system and suggest concrete workflow and template improvements."
